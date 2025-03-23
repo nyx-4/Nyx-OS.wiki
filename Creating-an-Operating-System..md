@@ -1,1 +1,0 @@
-Creating an Operating System is a daunting task. It's like a monster whom the hero fears, yet he muster up the courage to fight him; not fearing the consequence of fight.
