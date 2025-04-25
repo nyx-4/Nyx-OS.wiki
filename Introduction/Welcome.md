@@ -1,5 +1,8 @@
 # Welcome
-This project is dedicated to making a basic Operating System, for our second Semester C++ project. I have taken most references from the [OSDev Wiki](https://wiki.osdev.org/Creating_an_Operating_System). I'll make this wiki as Notes for my project companion and YOU!!
+This project is dedicated to making a basic Operating System, for our second Semester C++ project. I have taken most references from the [OSDev Wiki](https://wiki.osdev.org/Creating_an_Operating_System).
+
+## Disclaimer:
+> This wiki serves only as basis of personal notes, this is _NOT_ a tutorial for making an Operating system. If you are interested in OS Deving, checkout the [OSDev Wiki](https://wiki.osdev.org/).
 
 ## What is an Operating System?
 According to [OSDev Wiki](https://wiki.osdev.org/Introduction#What_is_an_Operating_System.3F), among other things, theres one important criterion for OS:
@@ -23,7 +26,7 @@ Shell is a special program often integrated with the OS, that provides a human i
 
 Modern shell also offer some useful features such as: Auto-Completion, Character Insertion, Shell History, Scrolling, Scripting etc.
 
-## Why develop an Operating System?
+## Why an Operating System?
 1. Having complete control over the machine.
 2. Research.
 3. To replace the currently available operating systems
