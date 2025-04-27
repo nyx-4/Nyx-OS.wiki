@@ -9,7 +9,9 @@ Here I have listed the roadmap taken from [Creating an Operating System - OSDev 
 
 ## Phase 0: Introduction  
 0.1  [Welcome to Operating Systems Development](Welcome)  
-0.2  [Building the latest GCC](Usage)  
+0.2  [Usage Guide](Usage)  
+0.3  [Documentation Guide](DocumentationGuide)  
+0.4  [FAQ's](FAQs)  
 ## Phase I: Beginning  
 1.1  [Setting up a Cross-Toolchain](SettingCrossCompiler)  
 1.2  [Creating a Hello World kernel](HelloWorld)  

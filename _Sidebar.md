@@ -1,6 +1,8 @@
 Phase 0: Introduction  
   0.1  [Welcome to Operating Systems Development](Welcome)  
-  0.2  [Building the latest GCC](Usage)  
+  0.2  [Usage Guide](Usage)  
+  0.3  [Documentation Guide](DocumentationGuide)  
+  0.4  [FAQ's](FAQs)  
 Phase I: Beginning  
   1.1  [Setting up a Cross-Toolchain](SettingCrossCompiler)  
   1.2  [Creating a Hello World kernel](HelloWorld)  
@@ -9,8 +11,8 @@ Phase I: Beginning
   1.5  [Multiboot](Multiboot)  
   1.6  [Global Descriptor Table](GlobalDescriptors)  
   1.7  [Memory Management](MemoryManagement)  
-  1.8 [Interrupts](Interrupts)  
-  1.9 [Multithreaded Kernel](Multithreading)  
+  1.8  [Interrupts](Interrupts)  
+  1.9  [Multithreaded Kernel](Multithreading)  
   1.10 [Keyboard](KeyboardSupport)  
   1.11 [Filesystem Support](FileSystem)  
 Phase II: User-Space  
